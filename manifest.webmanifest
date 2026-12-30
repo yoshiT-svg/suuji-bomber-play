@@ -1,2 +1,2 @@
-{"name":"数字ボンバー","short_name":"数字ボンバー","description":"小1〜中3の算数・数学を遊びながら学べるゲーム","lang":"ja","start_url":"./","scope":"./","display":"standalone","orientation":"portrait","background_color":"#ffd21f","theme_color":"#ffd21f","categories":["education","games"],
+{"name":"数字ボンバー","short_name":"数字ボンバー","description":"小1〜中3の算数・数学を遊びながら学べるゲーム","lang":"ja","start_url":"./","scope":"./","display":"standalone","background_color":"#ffd21f","theme_color":"#ffd21f","categories":["education","games"],
 "icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png"},{"src":"icon-maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]}
